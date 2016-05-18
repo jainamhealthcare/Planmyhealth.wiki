@@ -4,13 +4,21 @@ General Health check, Dental, Vision, Psychology, Diet, ENT checkup is included 
 Student Medical Assessment:
 
 •	General Health
+
 •	Dental Health
+
 •	Behavioral &Psychological Assessment
+
 •	Vision Check
+
 •	Dietary Assessment
+
 •	ENT Check
+
 •	Derma Check (Skin & Fair)
+
 •	Physical & Ergonomic Check
+
 •	Physical & Ergonomic Check
 
 Majority of the school students generally suffer from many preventable diseases such as Food borne diseases, Defective teeth, Obesity, Anemia etc., Such diseases unfavorably affect the learning capacity of the students. Health seeking behavior has to be initiated in the childhood itself. The best opportunity for facilitating this is found in school settings. The main focus of the School Health Program is to address the health needs of children.
